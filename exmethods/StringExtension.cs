@@ -31,5 +31,16 @@ namespace WpfApp
 
             return new string(result);
         }
+        // 2. Removes all vowels from a string
+        public static string RemoveVowels(this string input)
+        {
+            if (string.IsNullOrEmpty(input)) return input;
+
+            // Included 'y' and 'Y' for Polish language compatibility
+            char[] vowels = { 'a', 'e', 'i', 'o', 'u', 'y', 'A', 'E', 'I', 'O', 'U', 'Y' };
+
+            return new string(input.Where(c => !vowels.Contains(c)).ToArray());
+        }
+
     }
 }

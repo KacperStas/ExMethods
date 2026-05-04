@@ -27,7 +27,14 @@
                         Margin="0,0,10,5" 
                         Click="Task1Button_Click"/>
 
-                <!-- You can easily add Task 2, 3, 4, and 5 buttons here later -->
+                <!-- NEW: Task 2 Button -->
+                <Button x:Name="Task2Button" 
+                        Content="Test Task 2 (Remove Vowels)" 
+                        Padding="10,5" 
+                        Margin="0,0,10,5" 
+                        Click="Task2Button_Click"/>
+
+                <!-- You can easily add Task 3, 4, and 5 buttons here later -->
 
             </WrapPanel>
         </GroupBox>
