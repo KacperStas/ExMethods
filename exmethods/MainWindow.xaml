@@ -21,35 +21,40 @@
         <!-- Actions Section -->
         <GroupBox Header="Extension Methods" Grid.Row="1" Margin="0,0,0,10" Padding="5">
             <WrapPanel>
+                <!-- Task 1 -->
                 <Button x:Name="Task1Button" 
                         Content="Test Task 1 (Capitalize Alternating)" 
                         Padding="10,5" 
                         Margin="0,0,10,5" 
                         Click="Task1Button_Click"/>
 
-                <!-- Task 2 Button -->
+                <!-- Task 2 -->
                 <Button x:Name="Task2Button" 
                         Content="Test Task 2 (Remove Vowels)" 
                         Padding="10,5" 
                         Margin="0,0,10,5" 
                         Click="Task2Button_Click"/>
 
-                <!-- Task 3 Button -->
+                <!-- Task 3 -->
                 <Button x:Name="Task3Button" 
                         Content="Test Task 3 (Word Lengths Array)" 
                         Padding="10,5" 
                         Margin="0,0,10,5" 
                         Click="Task3Button_Click"/>
 
-                <!-- NEW: Task 4 Button -->
+                <!-- Task 4 -->
                 <Button x:Name="Task4Button" 
                         Content="Test Task 4 (Is Proper Sentence)" 
                         Padding="10,5" 
                         Margin="0,0,10,5" 
                         Click="Task4Button_Click"/>
 
-                <!-- You can easily add the Task 5 button here later -->
-
+                <!-- NEW: Task 5 Button -->
+                <Button x:Name="Task5Button" 
+                        Content="Test Task 5 (Most Frequent Element)" 
+                        Padding="10,5" 
+                        Margin="0,0,10,5" 
+                        Click="Task5Button_Click"/>
             </WrapPanel>
         </GroupBox>
 

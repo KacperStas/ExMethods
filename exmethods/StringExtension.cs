@@ -76,5 +76,17 @@ namespace WpfApp
 
             return true;
         }
+        // 5. Returns the most frequent element in an IEnumerable<T>
+        public static T GetMostFrequentElement<T>(this IEnumerable<T> collection)
+        {
+            if (collection == null || !collection.Any())
+                throw new ArgumentException("Collection cannot be null or empty.");
+
+            // Group by the element, order by the count descending, and grab the first one
+            return collection.GroupBy(x => x)
+                             .OrderByDescending(g => g.Count())
+                             .First()
+                             .Key;
+        }
     }
 }
