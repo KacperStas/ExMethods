@@ -42,5 +42,39 @@ namespace WpfApp
             return new string(input.Where(c => !vowels.Contains(c)).ToArray());
         }
 
+        // 3. Returns an array containing the lengths of each individual word
+        public static int[] GetWordLengths(this string input)
+        {
+            if (string.IsNullOrWhiteSpace(input)) return Array.Empty<int>();
+
+            return input.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries)
+                        .Select(word => word.Length)
+                        .ToArray();
+        }
+        // 4. Checks if the string is a proper sentence
+        public static bool IsProperSentence(this string input)
+        {
+            if (string.IsNullOrWhiteSpace(input)) return false;
+
+            // Rule 1: Starts with a capital letter
+            if (!char.IsUpper(input[0])) return false;
+
+            char[] punctuationMarks = { '.', '?', '!' };
+            char lastChar = input[input.Length - 1];
+
+            // Rule 2: Ends with an appropriate punctuation mark
+            if (!punctuationMarks.Contains(lastChar)) return false;
+
+            // Rule 3: Contains NO punctuation marks anywhere else
+            for (int i = 0; i < input.Length - 1; i++)
+            {
+                if (punctuationMarks.Contains(input[i]))
+                {
+                    return false;
+                }
+            }
+
+            return true;
+        }
     }
 }
